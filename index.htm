@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kidzee Preschool – Varanasi | Admissions Open 2025–26</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Fraunces:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --sky: #dff0fb;
+      --peach: #fde8d8;
+      --lemon: #fef6d0;
+      --mint: #d8f3e8;
+      --sky-dark: #a8d8f0;
+      --peach-dark: #f7c5a0;
+      --accent-blue: #3a9fd1;
+      --accent-orange: #f07d42;
+      --accent-green: #38b27a;
+      --text-dark: #1e2d3d;
+      --text-mid: #4a5c6e;
+      --text-soft: #7a90a3;
+    }
+    * { scroll-behavior: smooth; }
+    body { font-family: 'Nunito', sans-serif; color: var(--text-dark); background: #fafcff; overflow-x: hidden; }
+    h1, h2, h3 { font-family: 'Fraunces', serif; }
+
+    /* NAVBAR */
+    #navbar { transition: box-shadow 0.3s, background 0.3s; }
+    #navbar.scrolled { background: #fff !important; box-shadow: 0 2px 20px rgba(0,0,0,0.08); }
+
+    /* HERO */
+    .hero-bg {
+      background: linear-gradient(135deg, #dff0fb 0%, #fde8d8 50%, #fef6d0 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(60px);
+      opacity: 0.5;
+      pointer-events: none;
+    }
+    .blob1 { width: 380px; height: 380px; background: #a8d8f0; top: -80px; left: -100px; }
+    .blob2 { width: 300px; height: 300px; background: #f7c5a0; bottom: -60px; right: -60px; }
+    .blob3 { width: 200px; height: 200px; background: #c4edda; top: 40%; right: 10%; }
+
+    /* CARDS */
+    .card { transition: transform 0.25s ease, box-shadow 0.25s ease; }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 16px 40px rgba(0,0,0,0.10); }
+
+    /* FLOATING WHATSAPP */
+    .wa-float {
+      position: fixed;
+      bottom: 28px;
+      right: 24px;
+      z-index: 999;
+      animation: pulse-wa 2.5s infinite;
+    }
+    @keyframes pulse-wa {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0.5); }
+      50% { box-shadow: 0 0 0 14px rgba(37,211,102,0); }
+    }
+
+    /* SECTION BADGE */
+    .section-badge {
+      display: inline-block;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 4px 14px;
+      border-radius: 999px;
+    }
+
+    /* GALLERY */
+    .gallery-item {
+      border-radius: 18px;
+      overflow: hidden;
+      position: relative;
+    }
+    .gallery-item::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(30,45,61,0.18), transparent);
+      border-radius: 18px;
+    }
+
+    /* TESTIMONIAL */
+    .star { color: #f5a623; }
+
+    /* SMOOTH NAV LINK */
+    .nav-link { position: relative; }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -2px; left: 0;
+      width: 0; height: 2px;
+      background: var(--accent-orange);
+      border-radius: 2px;
+      transition: width 0.25s;
+    }
+    .nav-link:hover::after { width: 100%; }
+
+    /* PROGRAM CARD ACCENT LINE */
+    .prog-card { border-top: 4px solid transparent; }
+    .prog-card-1 { border-top-color: #3a9fd1; }
+    .prog-card-2 { border-top-color: #f07d42; }
+    .prog-card-3 { border-top-color: #38b27a; }
+
+    /* CTA GRADIENT */
+    .cta-gradient {
+      background: linear-gradient(135deg, #3a9fd1 0%, #6dc8f5 50%, #38b27a 100%);
+    }
+
+    /* Fade in animation */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .fade-up { animation: fadeUp 0.7s ease both; }
+    .delay-1 { animation-delay: 0.15s; }
+    .delay-2 { animation-delay: 0.30s; }
+    .delay-3 { animation-delay: 0.45s; }
+
+    /* WAVY DIVIDER */
+    .wave-divider svg { display: block; }
+  </style>
+</head>
+<body>
+
+<!-- ===================== FLOATING WHATSAPP ===================== -->
+<a href="https://wa.me/918545000010?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20admissions%20at%20Kidzee."
+   target="_blank" rel="noopener"
+   class="wa-float rounded-full w-16 h-16 flex items-center justify-center shadow-xl"
+   style="background:#25d366;" aria-label="Chat on WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="white" class="w-9 h-9">
+    <path d="M16 3C9.373 3 4 8.373 4 15c0 2.385.668 4.61 1.832 6.5L4 29l7.697-1.817A11.93 11.93 0 0 0 16 27c6.627 0 12-5.373 12-12S22.627 3 16 3zm5.879 16.538c-.247.696-1.458 1.33-2.002 1.413-.51.077-1.155.109-1.863-.117-.43-.137-.981-.32-1.686-.625-2.96-1.28-4.893-4.27-5.042-4.47-.148-.202-1.21-1.61-1.21-3.073 0-1.462.767-2.18 1.039-2.479.27-.298.59-.373.787-.373.197 0 .394.002.567.01.182.008.425-.069.665.508.247.592.84 2.048.915 2.196.074.148.123.32.024.518-.099.197-.148.32-.296.494-.148.173-.311.387-.444.52-.148.148-.302.309-.13.607.173.298.768 1.268 1.65 2.054 1.133 1.011 2.088 1.324 2.386 1.472.297.148.47.124.642-.074.173-.197.739-.863.936-1.16.198-.297.395-.247.666-.148.27.099 1.72.812 2.016.961.297.148.494.222.567.345.074.123.074.716-.173 1.42z"/>
+  </svg>
+</a>
+
+<!-- ===================== NAVBAR ===================== -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 py-3 px-4 md:px-8 flex items-center justify-between" style="background:rgba(255,255,255,0.85);backdrop-filter:blur(12px);">
+  <div class="flex items-center gap-2">
+    <!-- Logo mark -->
+    <div class="w-9 h-9 rounded-xl flex items-center justify-center shadow-sm" style="background:linear-gradient(135deg,#3a9fd1,#f07d42);">
+      <span class="text-white font-black text-lg leading-none" style="font-family:'Nunito',sans-serif;">K</span>
+    </div>
+    <div>
+      <p class="font-black text-lg leading-none" style="color:#1e2d3d;">Kidzee</p>
+      <p class="text-xs font-semibold leading-none" style="color:#7a90a3;">Preschool · Varanasi</p>
+    </div>
+  </div>
+
+  <!-- Desktop nav -->
+  <div class="hidden md:flex items-center gap-7 text-sm font-700">
+    <a href="#why" class="nav-link font-bold" style="color:#4a5c6e;">Why Us</a>
+    <a href="#programs" class="nav-link font-bold" style="color:#4a5c6e;">Programs</a>
+    <a href="#facilities" class="nav-link font-bold" style="color:#4a5c6e;">Facilities</a>
+    <a href="#gallery" class="nav-link font-bold" style="color:#4a5c6e;">Gallery</a>
+    <a href="#contact" class="nav-link font-bold" style="color:#4a5c6e;">Contact</a>
+    <a href="#contact" class="px-5 py-2 rounded-full text-white font-bold shadow-md transition-transform hover:scale-105"
+       style="background:linear-gradient(90deg,#f07d42,#e05a20);">Book a Visit</a>
+  </div>
+
+  <!-- Mobile hamburger -->
+  <button id="menu-btn" class="md:hidden flex flex-col gap-1.5 p-2" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+    <span class="block w-6 h-0.5 rounded" style="background:#4a5c6e;"></span>
+    <span class="block w-6 h-0.5 rounded" style="background:#4a5c6e;"></span>
+    <span class="block w-6 h-0.5 rounded" style="background:#4a5c6e;"></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden fixed top-16 left-0 right-0 z-40 bg-white shadow-xl rounded-b-2xl py-6 px-6 flex flex-col gap-4 text-sm font-bold" style="color:#4a5c6e;">
+  <a href="#why" onclick="document.getElementById('mobile-menu').classList.add('hidden')" class="py-2 border-b" style="border-color:#f0f4f8;">Why Us</a>
+  <a href="#programs" onclick="document.getElementById('mobile-menu').classList.add('hidden')" class="py-2 border-b" style="border-color:#f0f4f8;">Programs</a>
+  <a href="#facilities" onclick="document.getElementById('mobile-menu').classList.add('hidden')" class="py-2 border-b" style="border-color:#f0f4f8;">Facilities</a>
+  <a href="#gallery" onclick="document.getElementById('mobile-menu').classList.add('hidden')" class="py-2 border-b" style="border-color:#f0f4f8;">Gallery</a>
+  <a href="#contact" onclick="document.getElementById('mobile-menu').classList.add('hidden')" class="py-2">Contact</a>
+  <a href="#contact" class="mt-2 py-3 text-center rounded-full text-white font-bold" style="background:linear-gradient(90deg,#f07d42,#e05a20);">📅 Book a Visit</a>
+</div>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero-bg min-h-screen flex items-center pt-24 pb-16 px-4 md:px-10 relative">
+  <div class="hero-blob blob1"></div>
+  <div class="hero-blob blob2"></div>
+  <div class="hero-blob blob3"></div>
+
+  <div class="max-w-6xl mx-auto w-full grid md:grid-cols-2 gap-12 items-center">
+    <!-- Left -->
+    <div class="fade-up">
+      <span class="section-badge mb-5" style="background:#dff0fb;color:#3a9fd1;">✦ Kidzee Franchise · Est. 2008</span>
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-5" style="color:#1e2d3d;">
+        A Safe &amp; Nurturing<br/>
+        <span style="color:#f07d42;">Start for</span> Your Child
+      </h1>
+      <p class="text-lg md:text-xl leading-relaxed mb-8 font-medium" style="color:#4a5c6e; max-width:480px;">
+        India's most trusted preschool chain, now in Varanasi. We blend play-based learning with genuine warmth — so your child's first school feels like a second home.
+      </p>
+
+      <!-- Trust signals -->
+      <div class="flex flex-wrap gap-4 mb-9">
+        <div class="flex items-center gap-2 px-4 py-2 rounded-full shadow-sm" style="background:rgba(255,255,255,0.7);">
+          <span>🔒</span><span class="text-sm font-bold" style="color:#1e2d3d;">CCTV-Monitored Campus</span>
+        </div>
+        <div class="flex items-center gap-2 px-4 py-2 rounded-full shadow-sm" style="background:rgba(255,255,255,0.7);">
+          <span>👩‍🏫</span><span class="text-sm font-bold" style="color:#1e2d3d;">Trained Educators</span>
+        </div>
+        <div class="flex items-center gap-2 px-4 py-2 rounded-full shadow-sm" style="background:rgba(255,255,255,0.7);">
+          <span>🏫</span><span class="text-sm font-bold" style="color:#1e2d3d;">Ages 2–6 Years</span>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-4">
+        <a href="#contact"
+           class="px-7 py-4 rounded-2xl text-white font-bold text-base shadow-lg transition-transform hover:scale-105"
+           style="background:linear-gradient(135deg,#f07d42,#e05a20);">
+          📅 Book a Visit
+        </a>
+        <a href="https://wa.me/918545000010?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20admissions."
+           target="_blank"
+           class="px-7 py-4 rounded-2xl font-bold text-base shadow-lg transition-transform hover:scale-105 flex items-center gap-2"
+           style="background:#25d366;color:#fff;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="w-5 h-5"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.82.484 3.527 1.332 4.997L2 22l5.147-1.312A9.956 9.956 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm4.5 13.938c-.182.51-1.073.977-1.474 1.038-.378.057-.854.08-1.378-.087-.317-.101-.724-.235-1.244-.461C10.09 15.57 8.67 13.44 8.56 13.29c-.11-.148-.892-1.185-.892-2.263 0-1.077.564-1.606.765-1.823.2-.218.435-.273.58-.273.144 0 .29.001.417.007.134.006.313-.051.49.374.182.435.619 1.507.673 1.616.055.109.09.235.018.38-.072.145-.109.235-.218.362-.109.127-.23.284-.326.383-.109.109-.222.227-.095.447.127.218.565.932 1.213 1.51.833.743 1.535.974 1.754 1.083.218.109.345.09.472-.054.127-.145.543-.634.688-.852.145-.218.29-.181.49-.109.198.073 1.265.597 1.483.707.218.109.363.163.417.254.054.09.054.527-.127 1.044z"/></svg>
+          Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <!-- Right – Illustration panel -->
+    <div class="fade-up delay-2 flex justify-center">
+      <div class="relative w-full max-w-sm md:max-w-md">
+        <!-- Main card -->
+        <div class="rounded-3xl shadow-2xl overflow-hidden" style="background:linear-gradient(160deg,#fff8f3,#e8f7f0);">
+          <img src="https://placehold.co/480x360/fde8d8/f07d42?text=Happy+Children+Learning"
+               alt="Happy children in classroom"
+               class="w-full object-cover"
+               style="height:260px;"/>
+          <div class="p-6">
+            <p class="text-base font-extrabold mb-1" style="color:#1e2d3d;">2025–26 Admissions Open</p>
+            <p class="text-sm font-medium" style="color:#7a90a3;">Limited seats available — enquire today!</p>
+            <div class="mt-4 flex items-center gap-3">
+              <div class="flex -space-x-2">
+                <div class="w-8 h-8 rounded-full border-2 border-white bg-sky-200 flex items-center justify-center text-xs">👧</div>
+                <div class="w-8 h-8 rounded-full border-2 border-white bg-peach-200 flex items-center justify-center text-xs">👦</div>
+                <div class="w-8 h-8 rounded-full border-2 border-white bg-green-200 flex items-center justify-center text-xs">👧</div>
+              </div>
+              <p class="text-xs font-bold" style="color:#4a5c6e;">120+ happy families enrolled this year</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating stats pill -->
+        <div class="absolute -bottom-5 -left-6 bg-white rounded-2xl shadow-xl px-5 py-3 flex items-center gap-3">
+          <span class="text-2xl">⭐</span>
+          <div>
+            <p class="text-lg font-black leading-none" style="color:#1e2d3d;">4.9/5</p>
+            <p class="text-xs font-semibold" style="color:#7a90a3;">Parent Rating</p>
+          </div>
+        </div>
+
+        <!-- Badge top-right -->
+        <div class="absolute -top-4 -right-4 w-20 h-20 rounded-full shadow-lg flex flex-col items-center justify-center" style="background:linear-gradient(135deg,#3a9fd1,#5eb8e8);">
+          <p class="text-white text-xs font-bold text-center leading-tight">15+<br/>Years<br/>Trust</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave divider -->
+<div class="wave-divider" style="margin-top:-2px;background:linear-gradient(135deg,#fef6d0,#dff0fb);">
+  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="height:60px;width:100%;">
+    <path d="M0,30 C360,70 1080,-10 1440,30 L1440,0 L0,0 Z" fill="url(#heroGrad)"/>
+    <defs>
+      <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" style="stop-color:#dff0fb"/>
+        <stop offset="50%" style="stop-color:#fde8d8"/>
+        <stop offset="100%" style="stop-color:#fef6d0"/>
+      </linearGradient>
+    </defs>
+  </svg>
+</div>
+
+<!-- ===================== WHY CHOOSE US ===================== -->
+<section id="why" class="py-20 px-4 md:px-10" style="background:#fafcff;">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-14">
+      <span class="section-badge" style="background:#dff0fb;color:#3a9fd1;">✦ Why Parents Trust Us</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-4 mb-4" style="color:#1e2d3d;">Built Around Your Child's<br/><em>Safety &amp; Growth</em></h2>
+      <p class="text-base font-medium max-w-xl mx-auto" style="color:#7a90a3;">Every decision we make starts with one question: what's best for your child?</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Card 1 -->
+      <div class="card rounded-2xl p-6 shadow-md" style="background:#dff0fb;">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-5 shadow-sm" style="background:#3a9fd1;">
+          <span class="text-2xl">📹</span>
+        </div>
+        <h3 class="text-lg font-bold mb-2" style="color:#1e2d3d;">Safe Environment</h3>
+        <p class="text-sm leading-relaxed font-medium" style="color:#4a5c6e;">Full CCTV coverage, gated entry, daily sanitisation, and trained safety wardens — so you can work with peace of mind.</p>
+      </div>
+      <!-- Card 2 -->
+      <div class="card rounded-2xl p-6 shadow-md" style="background:#fde8d8;">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-5 shadow-sm" style="background:#f07d42;">
+          <span class="text-2xl">👩‍🏫</span>
+        </div>
+        <h3 class="text-lg font-bold mb-2" style="color:#1e2d3d;">Experienced Teachers</h3>
+        <p class="text-sm leading-relaxed font-medium" style="color:#4a5c6e;">All educators are Kidzee-certified with B.Ed / ECE qualifications and regularly trained in child psychology and development.</p>
+      </div>
+      <!-- Card 3 -->
+      <div class="card rounded-2xl p-6 shadow-md" style="background:#fef6d0;">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-5 shadow-sm" style="background:#f5b800;">
+          <span class="text-2xl">🎨</span>
+        </div>
+        <h3 class="text-lg font-bold mb-2" style="color:#1e2d3d;">Activity-Based Learning</h3>
+        <p class="text-sm leading-relaxed font-medium" style="color:#4a5c6e;">Our iLLUME curriculum uses art, music, storytelling, and outdoor play to build real cognitive and social skills.</p>
+      </div>
+      <!-- Card 4 -->
+      <div class="card rounded-2xl p-6 shadow-md" style="background:#d8f3e8;">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-5 shadow-sm" style="background:#38b27a;">
+          <span class="text-2xl">🤝</span>
+        </div>
+        <h3 class="text-lg font-bold mb-2" style="color:#1e2d3d;">Low Student-Teacher Ratio</h3>
+        <p class="text-sm leading-relaxed font-medium" style="color:#4a5c6e;">Maximum 15 children per educator — so every child receives individual attention and care they deserve.</p>
+      </div>
+    </div>
+
+    <!-- Stats strip -->
+    <div class="mt-12 rounded-2xl p-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-center shadow-sm" style="background:linear-gradient(135deg,#1e2d3d,#2d4a62);">
+      <div>
+        <p class="text-3xl font-black" style="color:#fef6d0;">15+</p>
+        <p class="text-sm font-semibold mt-1" style="color:#a8d8f0;">Years in Varanasi</p>
+      </div>
+      <div>
+        <p class="text-3xl font-black" style="color:#fde8d8;">500+</p>
+        <p class="text-sm font-semibold mt-1" style="color:#a8d8f0;">Families Enrolled</p>
+      </div>
+      <div>
+        <p class="text-3xl font-black" style="color:#d8f3e8;">1:15</p>
+        <p class="text-sm font-semibold mt-1" style="color:#a8d8f0;">Teacher–Child Ratio</p>
+      </div>
+      <div>
+        <p class="text-3xl font-black" style="color:#fef6d0;">4.9★</p>
+        <p class="text-sm font-semibold mt-1" style="color:#a8d8f0;">Parent Rating</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROGRAMS ===================== -->
+<section id="programs" class="py-20 px-4 md:px-10" style="background:linear-gradient(160deg,#fef6d0,#dff0fb);">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-14">
+      <span class="section-badge" style="background:rgba(255,255,255,0.7);color:#f07d42;">✦ Our Programs</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-4 mb-4" style="color:#1e2d3d;">The Right Program<br/><em>for Every Age</em></h2>
+      <p class="text-base font-medium max-w-xl mx-auto" style="color:#7a90a3;">Carefully designed milestones for each stage of early childhood.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-7">
+      <!-- Playgroup -->
+      <div class="card bg-white rounded-2xl shadow-md overflow-hidden prog-card prog-card-1">
+        <div class="p-7">
+          <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-5" style="background:#dff0fb;">
+            <span class="text-3xl">🌱</span>
+          </div>
+          <span class="text-xs font-extrabold tracking-widest uppercase" style="color:#3a9fd1;">Playgroup</span>
+          <h3 class="text-xl font-bold mt-1 mb-3" style="color:#1e2d3d;">Ages 2–3 Years</h3>
+          <p class="text-sm leading-relaxed font-medium mb-5" style="color:#4a5c6e;">First steps into the world outside home. We focus on sensory exploration, language development, and building confidence through free play in a loving environment.</p>
+          <ul class="space-y-2 text-sm font-semibold" style="color:#7a90a3;">
+            <li>✔ Sensory play &amp; motor skills</li>
+            <li>✔ Hindi &amp; English rhymes</li>
+            <li>✔ Social interaction basics</li>
+            <li>✔ 3 hours/day flexible timing</li>
+          </ul>
+        </div>
+        <div class="px-7 pb-6">
+          <a href="#contact" class="block text-center py-3 rounded-xl font-bold text-sm transition-all hover:shadow-md" style="background:#dff0fb;color:#3a9fd1;">Enquire Now →</a>
+        </div>
+      </div>
+
+      <!-- Nursery -->
+      <div class="card bg-white rounded-2xl shadow-md overflow-hidden prog-card prog-card-2 relative" style="transform:scale(1.03);">
+        <div class="absolute top-4 right-4 px-3 py-1 rounded-full text-xs font-bold" style="background:#f07d42;color:#fff;">Most Popular</div>
+        <div class="p-7">
+          <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-5" style="background:#fde8d8;">
+            <span class="text-3xl">🌻</span>
+          </div>
+          <span class="text-xs font-extrabold tracking-widest uppercase" style="color:#f07d42;">Nursery</span>
+          <h3 class="text-xl font-bold mt-1 mb-3" style="color:#1e2d3d;">Ages 3–4 Years</h3>
+          <p class="text-sm leading-relaxed font-medium mb-5" style="color:#4a5c6e;">A structured yet joyful day. Children learn numbers, alphabets, colours, and begin early writing — all through stories, songs, and hands-on activities.</p>
+          <ul class="space-y-2 text-sm font-semibold" style="color:#7a90a3;">
+            <li>✔ Early literacy &amp; numeracy</li>
+            <li>✔ Art, craft &amp; music</li>
+            <li>✔ Outdoor play sessions</li>
+            <li>✔ Monthly parent updates</li>
+          </ul>
+        </div>
+        <div class="px-7 pb-6">
+          <a href="#contact" class="block text-center py-3 rounded-xl font-bold text-sm text-white transition-all hover:shadow-md" style="background:#f07d42;">Enquire Now →</a>
+        </div>
+      </div>
+
+      <!-- KG -->
+      <div class="card bg-white rounded-2xl shadow-md overflow-hidden prog-card prog-card-3">
+        <div class="p-7">
+          <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-5" style="background:#d8f3e8;">
+            <span class="text-3xl">🎒</span>
+          </div>
+          <span class="text-xs font-extrabold tracking-widest uppercase" style="color:#38b27a;">Kindergarten</span>
+          <h3 class="text-xl font-bold mt-1 mb-3" style="color:#1e2d3d;">Ages 4–5 Years</h3>
+          <p class="text-sm leading-relaxed font-medium mb-5" style="color:#4a5c6e;">School-readiness programme. Children develop reading confidence, logical thinking, emotional intelligence, and classroom discipline before Class 1.</p>
+          <ul class="space-y-2 text-sm font-semibold" style="color:#7a90a3;">
+            <li>✔ Reading &amp; writing readiness</li>
+            <li>✔ STEM activities &amp; puzzles</li>
+            <li>✔ Field visits &amp; events</li>
+            <li>✔ Progress report cards</li>
+          </ul>
+        </div>
+        <div class="px-7 pb-6">
+          <a href="#contact" class="block text-center py-3 rounded-xl font-bold text-sm transition-all hover:shadow-md" style="background:#d8f3e8;color:#38b27a;">Enquire Now →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FACILITIES ===================== -->
+<section id="facilities" class="py-20 px-4 md:px-10 bg-white">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-14">
+      <span class="section-badge" style="background:#d8f3e8;color:#38b27a;">✦ Our Campus</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-4 mb-4" style="color:#1e2d3d;">Facilities Designed<br/><em>for Little Learners</em></h2>
+      <p class="text-base font-medium max-w-xl mx-auto" style="color:#7a90a3;">Every corner of our campus is thoughtfully designed keeping child safety and joy in mind.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="rounded-2xl overflow-hidden shadow-md flex flex-col md:flex-row items-center gap-5 p-6" style="background:#dff0fb;">
+        <div class="w-20 h-20 flex-shrink-0 rounded-2xl flex items-center justify-center text-4xl shadow-sm" style="background:#fff;">🏫</div>
+        <div>
+          <h3 class="text-base font-extrabold mb-1" style="color:#1e2d3d;">Bright, Airy Classrooms</h3>
+          <p class="text-sm font-medium leading-relaxed" style="color:#4a5c6e;">Spacious, well-ventilated rooms with age-appropriate furniture, wall murals, and learning corners. No overcrowding — ever.</p>
+        </div>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden shadow-md flex flex-col md:flex-row items-center gap-5 p-6" style="background:#fde8d8;">
+        <div class="w-20 h-20 flex-shrink-0 rounded-2xl flex items-center justify-center text-4xl shadow-sm" style="background:#fff;">🛝</div>
+        <div>
+          <h3 class="text-base font-extrabold mb-1" style="color:#1e2d3d;">Dedicated Play Area</h3>
+          <p class="text-sm font-medium leading-relaxed" style="color:#4a5c6e;">Soft-floored outdoor play zone with slides, swings, and sandbox. Fully shaded and supervised at all times during school hours.</p>
+        </div>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden shadow-md flex flex-col md:flex-row items-center gap-5 p-6" style="background:#fef6d0;">
+        <div class="w-20 h-20 flex-shrink-0 rounded-2xl flex items-center justify-center text-4xl shadow-sm" style="background:#fff;">🔒</div>
+        <div>
+          <h3 class="text-base font-extrabold mb-1" style="color:#1e2d3d;">Comprehensive Safety Measures</h3>
+          <p class="text-sm font-medium leading-relaxed" style="color:#4a5c6e;">CCTV on all entry/exit points, biometric attendance, gated campus, and a strict parent/guardian pick-up policy for child safety.</p>
+        </div>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden shadow-md flex flex-col md:flex-row items-center gap-5 p-6" style="background:#d8f3e8;">
+        <div class="w-20 h-20 flex-shrink-0 rounded-2xl flex items-center justify-center text-4xl shadow-sm" style="background:#fff;">🧼</div>
+        <div>
+          <h3 class="text-base font-extrabold mb-1" style="color:#1e2d3d;">Hygiene &amp; Cleanliness</h3>
+          <p class="text-sm font-medium leading-relaxed" style="color:#4a5c6e;">Child-height washbasins, daily sanitisation of toys and surfaces, clean washrooms, and a strict no-shoes policy in classrooms.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALLERY ===================== -->
+<section id="gallery" class="py-20 px-4 md:px-10" style="background:#fafcff;">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-14">
+      <span class="section-badge" style="background:#fde8d8;color:#f07d42;">✦ Our World</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-4 mb-4" style="color:#1e2d3d;">A Peek Inside<br/><em>Kidzee Varanasi</em></h2>
+      <p class="text-base font-medium max-w-xl mx-auto" style="color:#7a90a3;">A glimpse of the joy, learning, and love that defines our campus every single day.</p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+      <div class="gallery-item col-span-1 row-span-1 shadow-md" style="height:200px;">
+        <img src="https://placehold.co/400x200/fde8d8/f07d42?text=Art+%26+Craft+Time" alt="Art and Craft" class="w-full h-full object-cover"/>
+      </div>
+      <div class="gallery-item col-span-1 shadow-md" style="height:200px;">
+        <img src="https://placehold.co/400x200/dff0fb/3a9fd1?text=Story+Time" alt="Story Time" class="w-full h-full object-cover"/>
+      </div>
+      <div class="gallery-item col-span-1 row-span-2 shadow-md" style="height:420px;">
+        <img src="https://placehold.co/400x420/d8f3e8/38b27a?text=Play+Area+Fun" alt="Play Area" class="w-full h-full object-cover"/>
+      </div>
+      <div class="gallery-item col-span-1 shadow-md" style="height:200px;">
+        <img src="https://placehold.co/400x200/fef6d0/f5b800?text=Morning+Assembly" alt="Morning Assembly" class="w-full h-full object-cover"/>
+      </div>
+      <div class="gallery-item col-span-1 shadow-md" style="height:200px;">
+        <img src="https://placehold.co/400x200/f0d8fb/8a4fd1?text=Music+%26+Dance" alt="Music and Dance" class="w-full h-full object-cover"/>
+      </div>
+      <div class="gallery-item col-span-1 md:col-span-2 shadow-md" style="height:200px;">
+        <img src="https://placehold.co/820x200/fde8d8/f07d42?text=Annual+Day+Celebration" alt="Annual Day" class="w-full h-full object-cover"/>
+      </div>
+      <div class="gallery-item col-span-1 shadow-md" style="height:200px;">
+        <img src="https://placehold.co/400x200/dff0fb/3a9fd1?text=Science+Activity" alt="Science Activity" class="w-full h-full object-cover"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section id="testimonials" class="py-20 px-4 md:px-10" style="background:linear-gradient(160deg,#dff0fb,#fde8d8);">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-14">
+      <span class="section-badge" style="background:rgba(255,255,255,0.7);color:#3a9fd1;">✦ What Parents Say</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-4 mb-4" style="color:#1e2d3d;">Trusted by Varanasi<br/><em>Families</em></h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <!-- T1 -->
+      <div class="card bg-white rounded-2xl p-6 shadow-md">
+        <div class="flex gap-0.5 mb-4">
+          <span class="star text-lg">★</span><span class="star text-lg">★</span><span class="star text-lg">★</span><span class="star text-lg">★</span><span class="star text-lg">★</span>
+        </div>
+        <p class="text-sm leading-relaxed font-medium mb-5" style="color:#4a5c6e;">"My daughter Priya used to cry every morning before school. Within 2 weeks at Kidzee, she started asking when school would start. The teachers here are incredibly patient and loving."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full flex items-center justify-center font-black text-white" style="background:linear-gradient(135deg,#3a9fd1,#5eb8e8);">S</div>
+          <div>
+            <p class="font-bold text-sm" style="color:#1e2d3d;">Sunita Mishra</p>
+            <p class="text-xs font-semibold" style="color:#7a90a3;">Mother of Priya, Age 3 · Sigra</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- T2 -->
+      <div class="card bg-white rounded-2xl p-6 shadow-md" style="border: 2px solid #dff0fb;">
+        <div class="flex gap-0.5 mb-4">
+          <span class="star text-lg">★</span><span class="star text-lg">★</span><span class="star text-lg">★</span><span class="star text-lg">★</span><span class="star text-lg">★</span>
+        </div>
+        <p class="text-sm leading-relaxed font-medium mb-5" style="color:#4a5c6e;">"The CCTV access and regular WhatsApp updates from teachers gave us so much confidence as working parents. Rohan has grown so much in just one year — his vocabulary and confidence are amazing."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full flex items-center justify-center font-black text-white" style="background:linear-gradient(135deg,#f07d42,#e05a20);">R</div>
+          <div>
+            <p class="font-bold text-sm" style="color:#1e2d3d;">Rajesh &amp; Pooja Gupta</p>
+            <p class="text-xs font-semibold" style="color:#7a90a3;">Parents of Rohan, Age 4 · Lanka</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- T3 -->
+      <div class="card bg-white rounded-2xl p-6 shadow-md">
+        <div class="flex gap-0.5 mb-4">
+          <span class="star text-lg">★</span><span class="star text-lg">★</span><span class="star text-lg">★</span><span class="star text-lg">★</span><span class="star text-lg">★</span>
+        </div>
+        <p class="text-sm leading-relaxed font-medium mb-5" style="color:#4a5c6e;">"Transferred from another preschool — the difference is night and day. The curriculum here is structured but not stressful. My son Aarav loves his art classes. School was never this fun for us!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full flex items-center justify-center font-black text-white" style="background:linear-gradient(135deg,#38b27a,#5ecb95);">A</div>
+          <div>
+            <p class="font-bold text-sm" style="color:#1e2d3d;">Anita Pandey</p>
+            <p class="text-xs font-semibold" style="color:#7a90a3;">Mother of Aarav, Age 5 · Bhelupur</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FINAL CTA ===================== -->
+<section class="py-20 px-4 md:px-10 cta-gradient relative overflow-hidden">
+  <div class="absolute inset-0 opacity-10">
+    <div style="position:absolute;top:-60px;right:-60px;width:300px;height:300px;background:#fff;border-radius:50%;"></div>
+    <div style="position:absolute;bottom:-80px;left:-40px;width:400px;height:400px;background:#fff;border-radius:50%;"></div>
+  </div>
+  <div class="max-w-3xl mx-auto text-center relative">
+    <span class="inline-block px-5 py-2 rounded-full text-sm font-extrabold mb-5 tracking-widest uppercase" style="background:rgba(255,255,255,0.25);color:#fff;">🎉 Admissions Open 2025–26</span>
+    <h2 class="text-3xl md:text-5xl font-bold text-white mb-5 leading-tight">Give Your Child the<br/><em>Best Start in Life</em></h2>
+    <p class="text-white text-base md:text-lg font-medium mb-8 leading-relaxed opacity-90">Limited seats available this academic year. Hundreds of families in Varanasi have already secured their spot. Don't wait — book your school visit today.</p>
+    <div class="flex flex-wrap gap-4 justify-center">
+      <a href="#contact"
+         class="px-8 py-4 rounded-2xl font-extrabold text-base shadow-xl transition-transform hover:scale-105"
+         style="background:#fff;color:#f07d42;">
+        📅 Schedule a Visit
+      </a>
+      <a href="https://wa.me/918545000010?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20admissions."
+         target="_blank"
+         class="px-8 py-4 rounded-2xl font-extrabold text-base shadow-xl transition-transform hover:scale-105 flex items-center gap-2"
+         style="background:#25d366;color:#fff;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="w-5 h-5"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.82.484 3.527 1.332 4.997L2 22l5.147-1.312A9.956 9.956 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm4.5 13.938c-.182.51-1.073.977-1.474 1.038-.378.057-.854.08-1.378-.087-.317-.101-.724-.235-1.244-.461C10.09 15.57 8.67 13.44 8.56 13.29c-.11-.148-.892-1.185-.892-2.263 0-1.077.564-1.606.765-1.823.2-.218.435-.273.58-.273.144 0 .29.001.417.007.134.006.313-.051.49.374.182.435.619 1.507.673 1.616.055.109.09.235.018.38-.072.145-.109.235-.218.362-.109.127-.23.284-.326.383-.109.109-.222.227-.095.447.127.218.565.932 1.213 1.51.833.743 1.535.974 1.754 1.083.218.109.345.09.472-.054.127-.145.543-.634.688-.852.145-.218.29-.181.49-.109.198.073 1.265.597 1.483.707.218.109.363.163.417.254.054.09.054.527-.127 1.044z"/></svg>
+        Chat on WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="py-20 px-4 md:px-10 bg-white">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-14">
+      <span class="section-badge" style="background:#dff0fb;color:#3a9fd1;">✦ Find Us</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-4 mb-4" style="color:#1e2d3d;">Come See Us<br/><em>in Varanasi</em></h2>
+      <p class="text-base font-medium max-w-xl mx-auto" style="color:#7a90a3;">We'd love to show you around. Walk-ins welcome — or book a time that suits you.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-10 items-start">
+      <!-- Contact Details -->
+      <div class="space-y-6">
+        <div class="rounded-2xl p-6 flex gap-4 items-start shadow-sm" style="background:#dff0fb;">
+          <div class="text-2xl mt-1">📍</div>
+          <div>
+            <p class="font-extrabold mb-1" style="color:#1e2d3d;">Address</p>
+            <p class="text-sm font-medium leading-relaxed" style="color:#4a5c6e;">Kidzee Preschool,<br/>Plot No. 14, Near Kamla Nehru Hospital,<br/>Sigra, Varanasi – 221010, Uttar Pradesh</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl p-6 flex gap-4 items-start shadow-sm" style="background:#fde8d8;">
+          <div class="text-2xl mt-1">📞</div>
+          <div>
+            <p class="font-extrabold mb-1" style="color:#1e2d3d;">Call Us</p>
+            <a href="tel:+918545000010" class="text-lg font-black" style="color:#f07d42;">+91 8545000010</a>
+            <p class="text-xs font-semibold mt-1" style="color:#7a90a3;">Mon – Sat, 8:00 AM to 5:00 PM</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl p-6 flex gap-4 items-start shadow-sm" style="background:#fef6d0;">
+          <div class="text-2xl mt-1">⏰</div>
+          <div>
+            <p class="font-extrabold mb-1" style="color:#1e2d3d;">School Hours</p>
+            <p class="text-sm font-medium" style="color:#4a5c6e;">Monday – Saturday<br/>8:00 AM – 12:30 PM (Morning Batch)<br/>1:00 PM – 4:00 PM (Afternoon Batch)</p>
+          </div>
+        </div>
+
+        <!-- WhatsApp Big Button -->
+        <a href="https://wa.me/918545000010?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20admissions%20at%20Kidzee%20Varanasi."
+           target="_blank"
+           class="flex items-center justify-center gap-3 py-4 rounded-2xl font-extrabold text-white text-base shadow-lg transition-transform hover:scale-105"
+           style="background:#25d366;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="w-6 h-6"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.82.484 3.527 1.332 4.997L2 22l5.147-1.312A9.956 9.956 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm4.5 13.938c-.182.51-1.073.977-1.474 1.038-.378.057-.854.08-1.378-.087-.317-.101-.724-.235-1.244-.461C10.09 15.57 8.67 13.44 8.56 13.29c-.11-.148-.892-1.185-.892-2.263 0-1.077.564-1.606.765-1.823.2-.218.435-.273.58-.273.144 0 .29.001.417.007.134.006.313-.051.49.374.182.435.619 1.507.673 1.616.055.109.09.235.018.38-.072.145-.109.235-.218.362-.109.127-.23.284-.326.383-.109.109-.222.227-.095.447.127.218.565.932 1.213 1.51.833.743 1.535.974 1.754 1.083.218.109.345.09.472-.054.127-.145.543-.634.688-.852.145-.218.29-.181.49-.109.198.073 1.265.597 1.483.707.218.109.363.163.417.254.054.09.054.527-.127 1.044z"/></svg>
+          Message Us on WhatsApp
+        </a>
+
+        <a href="tel:+918545000010"
+           class="flex items-center justify-center gap-3 py-4 rounded-2xl font-extrabold text-white text-base shadow-lg transition-transform hover:scale-105"
+           style="background:linear-gradient(135deg,#3a9fd1,#5eb8e8);">
+          📞 Call Us Now
+        </a>
+      </div>
+
+      <!-- Map -->
+      <div class="rounded-2xl overflow-hidden shadow-xl" style="height:420px;">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14439.956648804598!2d82.97831!3d25.318462!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x398e31988e3c9b85%3A0x99a8c5c9e7f0b44f!2sSigra%2C%20Varanasi%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade" title="Kidzee Varanasi Location">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="py-10 px-4 md:px-10 text-center" style="background:#1e2d3d;">
+  <div class="flex items-center justify-center gap-2 mb-4">
+    <div class="w-8 h-8 rounded-xl flex items-center justify-center" style="background:linear-gradient(135deg,#3a9fd1,#f07d42);">
+      <span class="text-white font-black text-base leading-none" style="font-family:'Nunito',sans-serif;">K</span>
+    </div>
+    <span class="font-black text-lg text-white">Kidzee Preschool · Varanasi</span>
+  </div>
+  <p class="text-xs font-semibold" style="color:#7a90a3;">Part of Zee Learn Ltd. · Kidzee Franchise Partner, Varanasi</p>
+  <p class="text-xs font-semibold mt-1" style="color:#4a5c6e;">© 2025 Kidzee Varanasi. All rights reserved.</p>
+  <div class="flex justify-center gap-6 mt-6 text-sm font-bold" style="color:#a8d8f0;">
+    <a href="#why" class="hover:underline">Why Us</a>
+    <a href="#programs" class="hover:underline">Programs</a>
+    <a href="#gallery" class="hover:underline">Gallery</a>
+    <a href="#contact" class="hover:underline">Contact</a>
+  </div>
+</footer>
+
+<script>
+  // Sticky navbar scroll effect
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Smooth scroll for all anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+      const target = document.querySelector(link.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
